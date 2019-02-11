@@ -6,7 +6,8 @@
 |Reading of reviews|     |***  |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
 |Keywords selection|*****|*****|     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
 |Selection of the research formula|     |     |**  |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
-|Reading of selected articles|     |     |***  |*****|*****|*****|*****|*****|*****|*****|*****|*****|*****|*****|*****|     |     |     |     |     |     |     |
+|Construction of articles clasification grid|     |     |*  |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
+|Reading of selected articles|     |     |**  |*****|*****|*****|*****|*****|*****|*****|*****|*****|*****|*****|*****|     |     |     |     |     |     |     |
 |Planning the interviews|     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |*****|     |     |     |     |     |     |
 |Interviews with companies/people|     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |*****|*****|*****|     |     |     |
 |Recycling protocol design|     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |*****|     |     |
