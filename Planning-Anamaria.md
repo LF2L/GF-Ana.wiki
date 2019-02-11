@@ -11,32 +11,25 @@
 |Task 7          |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
 
 ​```mermaid
-%% Example with selection of syntaxes
-        gantt
-        dateFormat  YYYY-MM-DD
-        title Adding GANTT diagram functionality to mermaid
+YYYY    2014    4 digit year
+YY    14    2 digit year
+Q    1..4    Quarter of year. Sets month to first month in quarter.
+M MM    1..12    Month number
+MMM MMMM    January..Dec    Month name in locale set by moment.locale()
+D DD    1..31    Day of month
+Do    1st..31st    Day of month with ordinal
+DDD DDDD    1..365    Day of year
+X    1410715640.579    Unix timestamp
+x    1410715640579    Unix ms timestamp
 
-        section A section
-        Completed task            :done,    des1, 2014-01-06,2014-01-08
-        Active task               :active,  des2, 2014-01-09, 3d
-        Future task               :         des3, after des2, 5d
-        Future task2               :         des4, after des3, 5d
-
-        section Critical tasks
-        Completed task in the critical line :crit, done, 2014-01-06,24h
-        Implement parser and jison          :crit, done, after des1, 2d
-        Create tests for parser             :crit, active, 3d
-        Future task in critical line        :crit, 5d
-        Create tests for renderer           :2d
-        Add to mermaid                      :1d
-
-        section Documentation
-        Describe gantt syntax               :active, a1, after des1, 3d
-        Add gantt diagram to demo page      :after a1  , 20h
-        Add another diagram to demo page    :doc1, after a1  , 48h
-
-        section Last section
-        Describe gantt syntax               :after doc1, 3d
-        Add gantt diagram to demo page      : 20h
-        Add another diagram to demo page    : 48h
+Input    Example    Description
+H HH    0..23    24 hour time
+h hh    1..12    12 hour time used with a A.
+a A    am pm    Post or ante meridiem
+m mm    0..59    Minutes
+s ss    0..59    Seconds
+S    0..9    Tenths of a second
+SS    0..99    Hundreds of a second
+SSS    0..999    Thousandths of a second
+Z ZZ    +12:00    Offset from UTC as +-HH:mm, +-HHmm, or Z
 ​```
