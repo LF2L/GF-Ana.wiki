@@ -12,4 +12,18 @@
 
 
 ## About Social aspects on Recycling
-- 
+- Public participation in plastics recycling schemes
+- Green waste collection and the public's recycling behaviour in the Borough of Wyre, England
+- Recycling behaviour in a London Borough: Results from large-scale household surveys
+- Public participation and recycling performance in England: A comparison of tools for behaviour change
+- An analysis of intentions to recycle household waste: The roles of past behaviour, perceived habit, and perceived lack of facilities
+- Recycling Behaviour Among Householders: Synthesizing Determinants Via a Meta-analysis
+
+## Logistics
+- Reverse Logistics in Plastics Recycling
+- An econometric analysis of regional differences in household waste collection: The case of plastic packaging waste in Sweden
+
+
+## Aplications
+- Framework for Assessment of Recycle Potential Applied to Plastics
+
