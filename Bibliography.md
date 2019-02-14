@@ -2,9 +2,17 @@
 
 ## About Recycling on Additive Manufacturing (AM)
 
-- Recycled polyethylene terephthalate as a new FFF feedstock material. Zander, N. E.; Gillan, M.; and Lambeth, R. H. Additive Manufacturing, 21(January): 174–182. 2018. 
-- Local and recyclable materials for additive manufacturing: 3D printing with mussel shells. Sauerwein, M.; and Doubrovski, E. L. Materials Today Communications, 15(June 2017): 214–217. 2018. 
-- Recycling meal-ready-to-eat (MRE) pouches into polymer filament for material extrusion additive manufacturing. Hart, K. R.; Frketic, J. B.; and Brown, J. R. Additive Manufacturing, 21(February): 536–543. 2018. 
+- M. Despeisse et al., “Unlocking value for a circular economy through 3D printing : A research agenda,” Technol. Forecast. Soc. Chang., vol. 115, pp. 75–84, 2017.
+- F. A. Cruz, H. Boudaoud, S. Hoppe, and M. Camargo, “Polymer recycling in an open-source additive manufacturing context : Mechanical issues,” Addit. Manuf., vol. 17, pp. 87–105, 2017.
+- I. Anderson, “Mechanical Properties of Specimens 3D Printed with Virgin and Recycled Polylactic Acid,” vol. 4, no. 2, pp. 110–115, 2017.
+- M. Sauerwein and E. L. Doubrovski, “Local and recyclable materials for additive manufacturing : 3D printing with mussel shells,” Mater. Today Commun., vol. 15, no. March, pp. 214–217, 2018.
+- N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
+- E. J. Hunt, C. Zhang, N. Anzalone, and J. M. Pearce, “Polymer recycling codes for distributed manufacturing with 3-D printers,” vol. 97, pp. 24–30, 2015.
+- K. R. Hart, J. B. Frketic, and J. R. Brown, “Recycling meal-ready-to-eat ( MRE ) pouches into polymer fi lament for material extrusion additive manufacturing,” Addit. Manuf., vol. 21, no. January, pp. 536–543, 2018.
+- M. A. Kreiger, M. L. Mulder, A. G. Glover, and J. M. Pearce, “Life cycle analysis of distributed recycling of post-consumer high density polyethylene for 3-D printing fi lament,” vol. 70, pp. 90–96, 2014.
+- B. Wendel, D. Rietzel, F. Ku, R. Feulner, and E. Schmachtenberg, “Additive Processing of Polymers,” pp. 799–809.
+- T. D. Ngo, A. Kashani, G. Imbalzano, K. T. Q. Nguyen, and D. Hui, “Additive manufacturing ( 3D printing ): A review of materials , methods , applications and challenges,” Compos. Part B, vol. 143, no. February, pp. 172–196, 2018.
+
 
 ## On Circular Economy
 - [Circular economy in cities: Reviewing how environmental research aligns with local practices](https://doi.org/10.1016/j.jclepro.2018.05.281)
