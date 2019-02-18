@@ -1,5 +1,20 @@
 # Bibliography
 
+## About Plastic Recycling + Sorting process (Technical Aspect)
+- Current approaches to waste polymer utilization and minimization: a review
+- Plastic flexible films waste management – A state of art review
+- Mechanical and chemical recycling of solid plastic waste
+- A review on automated sorting of source-separated municipal solid waste for recycling
+- Central sorting and recovery of MSW recyclable materials: A review of technological state-of-the-art, cases, practice and implications for materials recycling
+- Automated sorting of polymer flakes: Fluorescence labeling and development of a measurement system prototype
+- Recycling plastics from automotive shredder residues: A review
+- Plastics recycling: Challenges and opportunities
+- Prospect and current status of recycling waste plastics and technology for converting them into oil in China
+- See 'N' sort
+- Recycling of polymer wastes as blends. Thermodynamic, chemical aspects, applications at the industrial scale | [Le recyclage des mélanges de polymères thermoplastiques. Aspects thermodynamiques, chimiques et applications industrielles]
+- Sorting and recycling of domestic waste. Review of occupational health problems and their possible causes
+
+
 ## About Recycling on Additive Manufacturing (AM)
 
 - M. Despeisse et al., “Unlocking value for a circular economy through 3D printing : A research agenda,” Technol. Forecast. Soc. Chang., vol. 115, pp. 75–84, 2017.
