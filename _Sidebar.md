@@ -7,4 +7,4 @@
 1. [Results]()
 1. [Conclusions]()
 1. [Perspectives]()
-1. [Bibliography]()
+1. [Bibliography](https://github.com/LF2L/GF-Ana/wiki/Bibliography)
