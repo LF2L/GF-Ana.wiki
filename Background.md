@@ -16,4 +16,4 @@
 | Automotive | 5% |
 | Construction and demolition | 5% |
 
-* Consumer and household appliances, furniture, sport, health and safety.
+*: Consumer and household appliances, furniture, sport, health and safety.
