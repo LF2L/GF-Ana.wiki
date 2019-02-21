@@ -5,7 +5,7 @@
 | Recycling |
 | Collection systems on Recycling |
 
-## Plastic waste generation in Europe 2015
+## Plastic waste generation in Europe 2015 [1]
 
 | Industry | Percentage |
 |:--------:|:----------:|
@@ -17,3 +17,9 @@
 | Construction and demolition | 5% |
 
 *: Consumer and household appliances, furniture, sport, health and safety.
+
+## Polymers in main household packaging applications
+
+
+
+[1] http://ec.europa.eu/environment/circular-economy/pdf/plastics-strategy-brochure.pdf
