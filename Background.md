@@ -38,4 +38,14 @@
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
 
+## Possible sorting technologies
+
+- FT-NIR (Fourier Transform Near Infrared)
+- Manual sorting
+- Flotation
+- Electrostatic separation
+- Froth flotation
+- Magnetic density separation
+
+
 [1] http://ec.europa.eu/environment/circular-economy/pdf/plastics-strategy-brochure.pdf
