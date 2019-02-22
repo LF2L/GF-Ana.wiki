@@ -60,8 +60,22 @@ Mechanical recycling
 - Froth flotation
 - Magnetic density separation
 
-[1]	Plastics Europe, “Plastics – the Facts 2018,” 2018.
-[2]	European Comission, “A European strategy for plastics in a circular economy.”
-[3]	European Comission, “Plastic waste in the environment,” 2011.
-[4]	K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+### Exemple: PET traitement [5]
+
+- Source: Bottles and packaging
+- Steps considered in the material preparation:
+     1. Labels remotion
+     2. Rinse with soap and water
+     3. Rinse with ethanol
+     4. Dry at room temperature
+     5. Cut of PET material
+     6. Shredding with a cross-cutting paper shredder
+     7. Dry under vacuum overnight at 120°C
+     8. Extrusion
+
+
+[1] Plastics Europe, “Plastics – the Facts 2018,” 2018.
+[2] European Comission, “A European strategy for plastics in a circular economy.”
+[3] European Comission, “Plastic waste in the environment,” 2011.
+[4] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
 
