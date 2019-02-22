@@ -73,6 +73,8 @@ Mechanical recycling
      7. Dry under vacuum overnight at 120°C
      8. Extrusion
 
+[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/PET%20traitment.png]]
+
 
 [1] M. Okan, H. M. Aydin, and M. Barsbay, “Current approaches to waste polymer utilization and minimization : a review Meltem Okan , a Halil Murat Aydin b and Murat Barsbay c * STATE AND CONVENTIONAL METHODS OF,” no. May, 2018.
 [2] Plastics Europe, “Plastics – the Facts 2018,” 2018.
