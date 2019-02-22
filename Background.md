@@ -28,7 +28,7 @@
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Plastic%20applications.png]]
 
-## Articles about recycled plastics in 3D printing
+## Articles about recycled plastics in 3D printing - Scopus
 
 | Material | Articles |
 |:--------:|:----------:|
