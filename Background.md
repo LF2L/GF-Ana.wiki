@@ -65,7 +65,7 @@ Mechanical recycling
     4. Optical based sorting
     5. Spectral imaging based sorting
 
-### Exemple: PET traitement [6]
+### Example: PET treatment [6]
 
 - Source: Bottles and packaging
 - Steps considered in the material preparation:
