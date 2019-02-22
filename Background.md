@@ -42,16 +42,30 @@ Mechanical recycling
 - Grinding: size reduction from products to flakes
 - Compounding and pelletizing: optional reprocessing of the flakes into a granulate, which is easier to use for converters than flakes
 
-### Possible sorting technologies
+### Possible sorting technologies [5]
 
-- FT-NIR (Fourier Transform Near Infrared): Optical colour recognition divide PET into clear, blue and green. 
-- Manual sorting
-- Flotation: Density-based separation technique. Water is used as a flotation agent. Polymers with densities below 1 g/cm3 (unfilled PP and PE) will float and all the other common polymeres (PS, PET, PVC, ABS, etc.) will sink.
-- Electrostatic separation: The best separation results have been reported for binary mixes like ABS-PC, PET-PVC and PP-PE.
-- Froth flotation
-- Magnetic density separation
+- Direct sorting
+    1. Screw press
+    2. Disc screen
+    3. Shredder along with magnet
+    4. Magnetic drum
+    5. Magnetic head pulley
+    6. Magnetic overhead/cross belt
+    7. Eddy current
+    8. Magnetic density separation (MDS)
+    9. Triboelectrostatic separation
+    10. Hydrocyclone
+    11. Jigging
+    12. Froth flotation
+    13. Air separator
+- Indirect sorting
+    1. Eddy current based sorting
+    2. Laser Induced Breakdown Spectroscopy (LIBS)
+    3. X-ray based sorting
+    4. Optical based sorting
+    5. Spectral imaging based sorting
 
-### Exemple: PET traitement [5]
+### Exemple: PET traitement [6]
 
 - Source: Bottles and packaging
 - Steps considered in the material preparation:
@@ -66,17 +80,14 @@ Mechanical recycling
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/PET%20traitment.png]]
 
+[1] Plastics Europe, “Plastics – the Facts 2018,” 2018.
 
-[1] M. Okan, H. M. Aydin, and M. Barsbay, “Current approaches to waste polymer utilization and minimization : a review Meltem Okan , a Halil Murat Aydin b and Murat Barsbay c * STATE AND CONVENTIONAL METHODS OF,” no. May, 2018.
+[2] European Comission, “A European strategy for plastics in a circular economy.”
 
-[2] Plastics Europe, “Plastics – the Facts 2018,” 2018.
+[3] European Comission, “Plastic waste in the environment,” 2011.
 
-[3] European Comission, “A European strategy for plastics in a circular economy.”
+[4] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
 
-[4] European Comission, “Plastic waste in the environment,” 2011.
-
-[5] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+[5] S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
 
 [6] N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
-
-
