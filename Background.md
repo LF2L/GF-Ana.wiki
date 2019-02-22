@@ -74,8 +74,11 @@ Mechanical recycling
      8. Extrusion
 
 
-[1] Plastics Europe, “Plastics – the Facts 2018,” 2018.
-[2] European Comission, “A European strategy for plastics in a circular economy.”
-[3] European Comission, “Plastic waste in the environment,” 2011.
-[4] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+[1] M. Okan, H. M. Aydin, and M. Barsbay, “Current approaches to waste polymer utilization and minimization : a review Meltem Okan , a Halil Murat Aydin b and Murat Barsbay c * STATE AND CONVENTIONAL METHODS OF,” no. May, 2018.
+[2] Plastics Europe, “Plastics – the Facts 2018,” 2018.
+[3] European Comission, “A European strategy for plastics in a circular economy.”
+[4] European Comission, “Plastic waste in the environment,” 2011.
+[5] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+[6] N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
+
 
