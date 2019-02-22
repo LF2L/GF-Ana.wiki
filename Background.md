@@ -5,7 +5,11 @@
 | Recycling |
 | Collection systems on Recycling |
 
-## Plastic waste generation in Europe 2015 [1]
+## Plastic demand in Europe 2017 [1]
+
+[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/European%20plastic%20converter%20demand%202017.png]]
+
+## Plastic waste generation in Europe 2015 [2]
 
 | Industry | Percentage |
 |:--------:|:----------:|
@@ -20,7 +24,7 @@
 
 *: Consumer and household appliances, furniture, sport, health and safety.
 
-## Polymers in main household packaging applications [2]
+## Polymers in main household packaging applications [3]
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Plastic%20applications.png]]
 
@@ -38,10 +42,10 @@
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
 
-## Mechanical recycling - General steps [3]
+## Mechanical recycling - General steps [4]
 
 Mechanical recycling
-- Separatin and sorting: based on shape, density, size, colour or chemical composition
+- Separation and sorting: based on shape, density, size, colour or chemical composition
 - Baling: if the plastic is not processed where it is sorted, it is often baled in between for transport purposes.
 - Washing: removal of (often organic) contaminants
 - Grinding: size reduction from products to flakes
@@ -56,8 +60,8 @@ Mechanical recycling
 - Froth flotation
 - Magnetic density separation
 
-
-[1]	European Comission, “A European strategy for plastics in a circular economy.”
-[2]	European Comission, “Plastic waste in the environment,” 2011.
-[3]	K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+[1]	Plastics Europe, “Plastics – the Facts 2018,” 2018.
+[2]	European Comission, “A European strategy for plastics in a circular economy.”
+[3]	European Comission, “Plastic waste in the environment,” 2011.
+[4]	K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
 
