@@ -20,7 +20,7 @@
 
 *: Consumer and household appliances, furniture, sport, health and safety.
 
-## Polymers in main household packaging applications
+## Polymers in main household packaging applications [2]
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Plastic%20applications.png]]
 
@@ -38,7 +38,7 @@
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
 
-## Mechanical recycling - General steps
+## Mechanical recycling - General steps [3]
 
 Mechanical recycling
 - Separatin and sorting: based on shape, density, size, colour or chemical composition
@@ -57,4 +57,7 @@ Mechanical recycling
 - Magnetic density separation
 
 
-[1] http://ec.europa.eu/environment/circular-economy/pdf/plastics-strategy-brochure.pdf
+[1]	European Comission, “A European strategy for plastics in a circular economy.”
+[2]	European Comission, “Plastic waste in the environment,” 2011.
+[3]	K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+
