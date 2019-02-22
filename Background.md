@@ -38,7 +38,16 @@
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
 
-## Possible sorting technologies
+## Mechanical recycling - General steps
+
+Mechanical recycling
+- Separatin and sorting: based on shape, density, size, colour or chemical composition
+- Baling: if the plastic is not processed where it is sorted, it is often baled in between for transport purposes.
+- Washing: removal of (often organic) contaminants
+- Grinding: size reduction from products to flakes
+- Compounding and pelletizing: optional reprocessing of the flakes into a granulate, which is easier to use for converters than flakes
+
+### Possible sorting technologies
 
 - FT-NIR (Fourier Transform Near Infrared)
 - Manual sorting
