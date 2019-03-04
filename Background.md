@@ -7,17 +7,17 @@
 
 ## Plastic demand in Europe 2017 [1]
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/European%20plastic%20converter%20demand%202017.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/European%20plastic%20converter%20demand%202017.png]]
 
 ## Plastic waste generation in Europe 2015 [2]
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Plastic%20waste%20generation.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20waste%20generation.png]]
 
 Others: Consumer and household appliances, furniture, sport, health and safety.
 
 ## Polymers in main household packaging applications [3]
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Plastic%20applications.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20applications.png]]
 
 ## Articles about recycled plastics in 3D printing - Scopus
 
@@ -31,7 +31,7 @@ Others: Consumer and household appliances, furniture, sport, health and safety.
 | PC | 1 |
 | ABS | 7 |
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
 
 ## Mechanical recycling - General steps [4]
 
@@ -78,7 +78,7 @@ Mechanical recycling
      7. Dry under vacuum overnight at 120°C
      8. Extrusion
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Documents/Figures/Statistics/PET%20traitment.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/PET%20traitment.png]]
 
 [1] Plastics Europe, “Plastics – the Facts 2018,” 2018.
 
