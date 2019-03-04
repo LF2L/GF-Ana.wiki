@@ -49,13 +49,13 @@ _Figure 7. Plastic flows in France in 2012. [8]_
 
 ### Nancy
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Collected%20tons%20in%20Nancy%20-%202017.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Collected%20tonnes%20in%20Nancy%20-%202017.png]]
 
-_Figure 8. Collected tons in Nancy in 2017. [9]_
+_Figure 8. Collected tonnes in Nancy in 2017. [9]_
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20tons%20in%20Nancy%20-%202017.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20tonens%20in%20Nancy%20-%202017.png]]
 
-_Figure 9. Recycled tons in Nancy in 2017. [9]_
+_Figure 9. Recycled tonnes in Nancy in 2017. [9]_
 
 Others: Consumer and household appliances, furniture, sport, health and safety.
 
