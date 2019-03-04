@@ -53,7 +53,7 @@ _Figure 7. Plastic flows in France in 2012. [8]_
 
 _Figure 8. Collected tonnes in Nancy in 2017. [9]_
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20tonens%20in%20Nancy%20-%202017.png]]
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20tonnes%20in%20Nancy%20-%202017.png]]
 
 _Figure 9. Recycled tonnes in Nancy in 2017. [9]_
 
