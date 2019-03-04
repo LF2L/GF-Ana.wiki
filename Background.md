@@ -17,51 +17,59 @@ Additive manufacturing can be classified by the initial state of the feedstock m
 
 _Figure 1. Additive manufacturing classification. Adapted from [1]._
 
+Fused Deposition Modelling is the most common method of 3D Printing. This process usually uses thermoplastic polymer filaments that are heated until a temperature slightly higher than the melting temperature at the nozzle of the machine, reaching a semi-liquid state. At this point, the polymer is extruded on the platform to create the first layer of the object and after that, the polymer continues to be printed on top of the previous layer, so that, filament fuses with the previous layer and then is solidified at room temperature after printing [3], [4]. 
+
+The processing parameters that have been proven to affect the mechanical properties of the piece are especially those who produce inter-layer distortion i.e. the layer thickness, width, filaments orientation and air gap that could be present in the same layer or between layers. This technologies [3].
+
 ## Plastic recycling
 
 ### Europe
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/European%20plastic%20converter%20demand%202017.png]]
 
-_Figure 2. European plastic converter demand in 2017. [4]_
+_Figure 2. European plastic converter demand in 2017. [5]_
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Waste%20treatment%20in%20Europe%20-%202016.png]]
 
-_Figure 3. Waste treatment in Europe in 2016. [5]_
+_Figure 3. Waste treatment in Europe in 2016. [6]_
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20waste%20generation.png]]
 
-_Figure 4. Plastic waste generation in Europe in 2015. [6]_
+_Figure 4. Plastic waste generation in Europe in 2015. [7]_
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20resins%20content%20in%20waste%20streams%20in%20EU%20-%202012.png]]
 
-_Figure 5. Plastic resins content in waste streams in Europe in 2012. [7]_ 
+_Figure 5. Plastic resins content in waste streams in Europe in 2012. [8]_ 
+
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Principal%20uses%20of%20recycled%20plastics%20in%20Europe.png]]
+
+_Figure 6. Principal uses of recycled plastics in Europe. [9]_
 
 ### France
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Waste%20treatment%20in%20France%20-%202016.png]]
 
-_Figure 6. Waste treatment in France in 2016. [5]_
+_Figure 7. Waste treatment in France in 2016. [6]_
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20flows%20in%20France%20-%202012.png]]
 
-_Figure 7. Plastic flows in France in 2012. [8]_
+_Figure 8. Plastic flows in France in 2012. [10]_
 
 ### Nancy
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Collected%20tonnes%20in%20Nancy%20-%202017.png]]
 
-_Figure 8. Collected tonnes in Nancy in 2017. [9]_
+_Figure 9. Collected tonnes in Nancy in 2017. [11]_
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20tonnes%20in%20Nancy%20-%202017.png]]
 
-_Figure 9. Recycled tonnes in Nancy in 2017. [9]_
+_Figure 10. Recycled tonnes in Nancy in 2017. [11]_
 
 Others: Consumer and household appliances, furniture, sport, health and safety.
 
 ## Polymers in main household packaging applications
 
-_Table 1. Polymers in main household packaging applications. [10]_
+_Table 1. Polymers in main household packaging applications. [12]_
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20applications.png]]
 
 ## Articles about recycled plastics in 3D printing - Scopus
@@ -78,7 +86,8 @@ _Table 1. Polymers in main household packaging applications. [10]_
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Recycled%20plastics%20in%203D%20printing%20-%20Articles.png]]
 
-## Mechanical recycling - General steps [11]
+_Figure 11. Articles about recycled plastics in 3D printing._
+## Mechanical recycling - General steps [13]
 
 Mechanical recycling
 - Separation and sorting: based on shape, density, size, colour or chemical composition
@@ -87,7 +96,7 @@ Mechanical recycling
 - Grinding: size reduction from products to flakes
 - Compounding and pelletizing: optional reprocessing of the flakes into a granulate, which is easier to use for converters than flakes
 
-### Possible sorting technologies [12]
+### Possible sorting technologies [14]
 
 - Direct sorting
     1. Screw press
@@ -110,7 +119,7 @@ Mechanical recycling
     4. Optical based sorting
     5. Spectral imaging based sorting
 
-### Example: PET treatment [13]
+### Example: PET treatment [15]
 
 - Source: Bottles and packaging
 - Steps considered in the material preparation:
@@ -132,22 +141,27 @@ Mechanical recycling
 
 [3] T. D. Ngo, A. Kashani, G. Imbalzano, K. T. Q. Nguyen, and D. Hui, “Additive manufacturing ( 3D printing ): A review of materials , methods , applications and challenges,” Compos. Part B, vol. 143, no. February, pp. 172–196, 2018.
 
-[4] Plastics Europe, “Plastics – the Facts 2018,” 2018.
+[4] F. A. C. Sanchez, “Methodological proposition to evaluate polymer recycling in open-source additive manufacturing contexts Doctoral Dissertation,” 2016.
 
-[5] Eurostat, “Eurostat Database.” [Online]. Available: https://ec.europa.eu/eurostat/web/waste/data/database.
+[5] Plastics Europe, “Plastics – the Facts 2018,” 2018.
 
-[6] European Comission, “A European strategy for plastics in a circular economy.”
+[6] Eurostat, “Eurostat Database.” [Online]. Available: https://ec.europa.eu/eurostat/web/waste/data/database.
 
-[7] M. Hestin, T. Faninger, and L. Milios, “Increased EU Plastics Recycling Targets : Environmental , Economic and Social Impact Assessment Final Report Prepared for Plastic Recyclers Europe,” 2016.
+[7] European Comission, “A European strategy for plastics in a circular economy.”
 
-[8] Deloitte. ADEME, “Analyse de la chaîne de valeur du recyclage des plastiques en France - Synthèse,” 2014.
+[8] M. Hestin, T. Faninger, and L. Milios, “Increased EU Plastics Recycling Targets : Environmental , Economic and Social Impact Assessment Final Report Prepared for Plastic Recyclers Europe,” 2016.
 
-[9] GrandNancy, “Rapport annuel 2017,” 2017.
+[9] European Comission, “A circular economy for plastics,” 2019.
 
-[10] European Comission, “Plastic waste in the environment,” 2011.
+[10] Deloitte. ADEME, “Analyse de la chaîne de valeur du recyclage des plastiques en France - Synthèse,” 2014.
 
-[11] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+[11] GrandNancy, “Rapport annuel 2017,” 2017.
 
-[12] S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
+[12] European Comission, “Plastic waste in the environment,” 2011.
 
-[13] N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
+[13] K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+
+[14] S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
+
+[15] N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
+
