@@ -1,6 +1,6 @@
 # Bibliography
 ## CE and Preparation of Plastic
-- Green-washing or best case practices? Using circular economy and Cradle to Cradle case studies in business education
+- [Green-washing or best case practices? Using circular economy and Cradle to Cradle case studies in business education](https://doi.org/10.1016/j.jclepro.2019.02.005)
 
 ## About Plastic Recycling + Sorting process (Technical Aspect)
 - Current approaches to waste polymer utilization and minimization: a review
