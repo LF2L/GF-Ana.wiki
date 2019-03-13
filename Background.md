@@ -18,12 +18,17 @@ Additive manufacturing can be classified by the initial state of the feedstock m
 _Figure 1. Additive manufacturing classification. Adapted from [1]._
 
 Fused Deposition Modelling is the most common method of 3D Printing. This process usually uses thermoplastic polymer filaments that are heated until a temperature slightly higher than the melting temperature at the nozzle of the machine, reaching a semi-liquid state. At this point, the polymer is extruded on the platform to create the first layer of the object and after that, the polymer continues to be printed on top of the previous layer, so that, filament fuses with the previous layer and then is solidified at room temperature after printing [3], [4]. 
-
 In one hand, the processing parameters that have been proven to affect the mechanical properties of the piece are especially those who produce inter-layer distortion i.e. the layer thickness, width, filaments orientation and air gap that could be present in the same layer or between layers. That is why weak mechanical properties, layer-by-layer appearance, poor surface quality and limited number of thermoplastic materials are the main drawbacks [3]. On the other hand, the principal benefits of this technology are related to the process simplicity and the possible implementation of circularity concepts that lead to close the plastic loop in a particular production process, which makes it a potential reform agent in distribution of manufacturing and in the society as a whole [5]. 
 
-## Plastic recycling
+## Plastics and polymers
 
-### Europe
+Plastics are present in almost all market sectors, such as packaging, building and construction, automotive, electrical and electronic, household, agriculture, medical equipment, sports, etc. Because of the variety of utilities that plastics provide to industry and consumers, its demand is increasing year by year. For instances, in 2017 there was a growth of 3,88% in the world plastic production compared to 2016. This production was estimated in 348 million tonnes of plastic, of which 64,4 million tonnes were contributed by Europe. Asia was the continent with the highest production (50,1% of the global manufacture), among which China outstands with 29,4%. Europe is the following continent with 18,5% [6].
+
+Plastics are classified in two main groups: thermoplastics and thermosets. Thermoplastics can be melted after its solidification several times by heating them. This revocable state is accompanied by a deterioration in the mechanical and physical properties. Thermosets are produced by setting a chemical reaction in a mold in order to give them their shape. Generally, they are constituted by three-dimensional networks that makes them infundible and insoluble, so that once they are produced, its shape cannot be changed by heating since they start its decomposition. 
+
+In addition, all plastics are polymers but not all polymers are plastics. The main difference between them is the fact that polymers can be biologic or synthetic, while plastics are fabricated with petroleum and its derivates. Besides, polymers are divided in two principal groups: addition polymers and condensation polymers. On the one hand, addition polymers are constituted by polyolefins, such as polyethylene (PE), polypropylene (PP), polystyrene (PS) and polyvinyl chloride (PVC). One of its particularities is that their backbone chains are composed by carbon atoms, which make them resistant to degradation or to hydrolytic cleavage. In other words, this family of polymers are non-biodegradables due to its chemical inert character. 
+
+On the other hand, condensation polymers are represented by polyamides, polyesters and polyurethanes. Because of the presence of nitrogen or oxygen in its backbones, they are susceptible to degradation. This type of polymers tends to persist by decades in the environment as a result of additives that bring them resistance to oxidation and biodegradation and in general terms, they give to polymers enhanced functionalities. Among the additives managed in polymer manufacture, it is possible to find plasticizers, antioxidants, pigments, stabilizers, lubricants, etc [7].
 
 According to figure 2, in 2017 the polypropylene was the most consumed plastic in Europe, followed by LDPE and LLDPE. Polypropylene is demanded in food packaging, sweet and snack wrappers, hinged caps, microwave containers, pipes, automotive parts and bank notes, among others. In contrast, LDPE and LLDPE are used in the fabrication of reusable bags, trays and containers, agricultural film, food packaging film, etc. In figure 3 is possible to observe the distribution of plastic resins in the different waste streams that were produced in 2012 in Europe.
 
@@ -31,10 +36,14 @@ According to figure 2, in 2017 the polypropylene was the most consumed plastic i
 
 _Figure 2. European plastic converter demand in 2017. [6]_
 
-
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20resins%20content%20in%20waste%20streams%20in%20EU%20-%202012.png]]
 
 _Figure 3. Plastic resins content in waste streams in Europe in 2012. [7]_ 
+
+## Plastic recycling
+
+### Europe
+
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Waste%20treatment%20in%20Europe%20-%202016.png]]
 
