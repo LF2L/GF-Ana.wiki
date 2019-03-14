@@ -52,3 +52,5 @@
 ## Aplications
 - Framework for Assessment of Recycle Potential Applied to Plastics
 
+## Quality on Recycling
+- Badia, J.D., Ribes-Greus, A., 2016. Mechanical recycling of polylactide, upgrading trends and combination of valorization techniques. Eur. Polym. J. 84, 22–39. https://doi.org/10.1016/j.eurpolymj.2016.09.005
