@@ -54,3 +54,4 @@
 
 ## Quality on Recycling
 - Badia, J.D., Ribes-Greus, A., 2016. Mechanical recycling of polylactide, upgrading trends and combination of valorization techniques. Eur. Polym. J. 84, 22–39. https://doi.org/10.1016/j.eurpolymj.2016.09.005
+- Vilaplana, F., Karlsson, S., 2008. Quality Concepts for the Improved Use of Recycled Polymeric Materials: A Review. Macromol. Mater. Eng. 293, 274–297. https://doi.org/10.1002/mame.200700393
