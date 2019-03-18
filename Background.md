@@ -21,6 +21,7 @@ Fused Deposition Modelling is the most common method of 3D Printing. This proces
 
 In one hand, the processing parameters that have been proven to affect the mechanical properties of the piece are especially those who produce inter-layer distortion i.e. the layer thickness, width, filaments orientation and air gap that could be present in the same layer or between layers. That is why weak mechanical properties, layer-by-layer appearance, poor surface quality and limited number of thermoplastic materials are the main drawbacks [3]. On the other hand, the principal benefits of this technology are related to the process simplicity and the possible implementation of circularity concepts that lead to close the plastic loop in a particular production process, which makes it a potential reform agent in distribution of manufacturing and in the society as a whole [5]. 
 
+
 ## Plastics and polymers
 
 Plastics are present in almost all market sectors, such as packaging, building and construction, automotive, electrical and electronic, household, agriculture, medical equipment, sports, etc. Because of the variety of utilities that plastics provide to industry and consumers, its demand is increasing year by year. For instances, in 2017 there was a growth of 3,88% in the world plastic production compared to 2016. This production was estimated in 348 million tonnes of plastic, of which 64,4 million tonnes were contributed by Europe. Asia was the continent with the highest production (50,1% of the global manufacture), among which China outstands with 29,4%. Europe is the following continent with 18,5% [6].
@@ -30,6 +31,20 @@ Plastics are classified in two main groups: thermoplastics and thermosets. Therm
 In addition, all plastics are polymers but not all polymers are plastics. The main difference between them is the fact that polymers can be biologic or synthetic, while plastics are fabricated with petroleum and its derivates. Besides, polymers are divided in two principal groups: addition polymers and condensation polymers. On the one hand, addition polymers are constituted by polyolefins, such as polyethylene (PE), polypropylene (PP), polystyrene (PS) and polyvinyl chloride (PVC). One of its particularities is that their backbone chains are composed by carbon atoms, which make them resistant to degradation or to hydrolytic cleavage. In other words, this family of polymers are non-biodegradables due to its chemical inert character. 
 
 On the other hand, condensation polymers are represented by polyamides, polyesters and polyurethanes. Because of the presence of nitrogen or oxygen in its backbones, they are susceptible to degradation. This type of polymers tends to persist by decades in the environment as a result of additives that bring them resistance to oxidation and biodegradation and in general terms, they give to polymers enhanced functionalities. Among the additives managed in polymer manufacture, it is possible to find plasticizers, antioxidants, pigments, stabilizers, lubricants, etc [7].
+
+## Plastic recycling
+
+A representative schema of the lifecycle of polymers is shown in figure 2. 
+
+_Figure 2. Lifecycle of polymers. Adapted from [8]._
+
+As it is shown, plastic wastes can be produced from two sources: post- industrial and post-consumer usage. On the one hand, post-industrial waste has never contact with consumer and it comes directly from the production chain, so that it is clean, its composition is known and sometimes the waste stream is mono-stream, that is to say the stream is not contaminated by another substance. These characteristics lead the subsequent treatment process to be easier. On the other hand, post-consumer waste represents the plastic who have been in contact with the consumer and consequently it is normally contaminated with non-polymeric wastes, making the subsequent treatment process harder. For instances, packaging wastes, which tend to have a short life time, represent the largest share of post-consumer wastes, so that they are found in important rates in this type of waste [8].
+
+Waste treatment process is classified in three principal options: recycling, energy recovery and landfilling. Recycling is the process in which recovered material is used to manufacture a new product once material enters the waste stream [7]. Energy recovery refers to a combustion process which is performed in order to produce electricity and district heating. This process is convenient because of its high efficiency (above 90%) and yield due to their high calorific capacity [9]. On the other side, landfilling refers to the process in which plastic exits from its cycle and it is deposed in landfills so that it decomposes by itself. 
+
+As a result of increased globally production of plastic waste, the objective is to close the loop of the plastic cycle and to avoid the production of plastic waste promoting the re-use of plastic products, so that recycling is the preferred option. If it is not possible to recycle, energy recovery is the preferred option. In contrast, landfill is the option that should be avoided [8].
+
+Recycling process can be divided in two different techniques: mechanical and chemical recycling. On the one hand, mechanical recycling is the most common method for the recycling of plastic waste due to its technical and economic feasibility. In this process the polymer structure remains unchanged because of the physical operations to which plastic is subjected, such as separation and sorting (is based on size, colour, shape, density or chemical composition), bailing, washing, grinding and pelletizing. 
 
 
 
