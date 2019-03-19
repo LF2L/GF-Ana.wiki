@@ -36,6 +36,8 @@ On the other hand, condensation polymers are represented by polyamides, polyeste
 
 A representative schema of the lifecycle of polymers is shown in figure 2. 
 
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Plastic%20life%20cycle.png]]
+
 _Figure 2. Lifecycle of polymers. Adapted from [8]._
 
 As it is shown, plastic wastes can be produced from two sources: post- industrial and post-consumer usage. On the one hand, post-industrial waste has never contact with consumer and it comes directly from the production chain, so that it is clean, its composition is known and sometimes the waste stream is mono-stream, that is to say the stream is not contaminated by another substance. These characteristics lead the subsequent treatment process to be easier. On the other hand, post-consumer waste represents the plastic who have been in contact with the consumer and consequently it is normally contaminated with non-polymeric wastes, making the subsequent treatment process harder. For instances, packaging wastes, which tend to have a short life time, represent the largest share of post-consumer wastes, so that they are found in important rates in this type of waste [8].
