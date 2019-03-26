@@ -15,15 +15,25 @@ Over time the operational price of this technology has been decreasing until now
 
 Compared to conventional fabrication techniques, AM processing is slower. However, it is agile with regard to design and manufacturing of customized objects which meet the demands of individual and specific applications. In addition, AM processing is less wasteful in terms of construction material and replacement machine tools, allows the incorporation of more complex internal substructures, eliminates the need for expensive corrections steps at later stages at being possible to identify early design mistakes and also it can be considered economically favourable in cases where time and costs of producing moulds and tools for conventional fabrication processes exceeds the usually higher time and costs per part in AM.
 
-AM processing is composed by three principal steps which are illustrated in figure 1. In the first step, the desired object is virtually built with a Computer Assisted Design (CAD) or a 3D scan. If the object has overhanging portions, it must be designed with temporary support structures in order to prevent collapse during the construction process. In the second step, the virtual object is sliced into layered data and the information is sent to the printer. Finally, the construction of the designed object is realized by an additive manufacturing technology. The temporary supports and the surface roughness are removed by post-processing [2].
+AM processing is composed by three principal steps which are illustrated in figure 1. In the first step, the desired object is virtually built with a Computer Assisted Design (CAD) or a 3D scan. If the object has overhanging portions, it must be designed with temporary support structures in order to prevent collapse during the construction process. In the second step, the virtual object is sliced into layered data and the information is sent to the printer. Finally, the construction of the designed object is realized by an additive manufacturing technology. The temporary supports and the surface roughness are removed by post-processing.
 
 _Figure 1. General steps in Additive Manufacturing processing. Taken from [2]._
 
 AM classification has been made in different works by the application, the initial condition of the feedstock and the physical principle of the operation, among others [2]. In 2013 the ASTM International Organization defined different terms, nomenclature and acronyms related to Additive Manufacturing technologies with the aim of standardize terminology used by particular or industrial users of AM. In the document, AM process categories are proposed based on the machines categories in order to avoid the usage of an extensive list of commercial variations of a process methodology [4]. This classification is exhibited in table 1. From all the different sorts of additive manufacturing technologies, this work is focused on the Fused Deposition Modelling (FDM) technique. 
 
-[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/AM%20Classification.png]]
+_Table 1. Additive manufacturing classification. Adapted from [2]._
 
-_Figure 2. Additive manufacturing classification. Adapted from [1]._
+| Category | Description | Technologies |
+|:--------:|:-----------:|:------------:|
+|Binder jetting|A liquid bonding agent is selectively deposited to fuse powder materials|3D Powder Binding Process (3DP)|
+|Material jetting|Droplets of build material (such as photopolymer or thermoplastic materials) are selectively deposited|Inkjet Printing, Aerosol Jet Printing (AJ-P)|
+|Direct energy deposition|Focused thermal energy (e.g., laser or plasma arc) is used to fuse materials by melting as they are being deposited| |
+|Material extrusion|Material is selectively dispensed through a nozzle|Fused Deposition Modelling (FDM), 3D Dispensing (3D Plotting, 3D Micro-extrusion and 3D Fiber Deposition)|
+|Powder bed fusion|Thermal energy provided by a laser or an electron beam selectively fuses regions of a powder bed|Selective Laser Sintering (SLS)|
+|Sheet lamination|Sheets of material are bonded together to form an object|Laminated Object Manufacturing (LOM)|
+|Vat photopolymerization|Liquid photopolymer in a vat is selectively cured by light-activated polymerization|Stereolithography (SLA), Digital Light Processing (DLP), Continuous Liquid Interface Production (CLIP), Multiphoton Polymerization (Two photons: TPA)|
+
+
 
 Fused Deposition Modelling is the most common method of 3D Printing. This process usually uses thermoplastic polymer filaments that are heated until a temperature slightly higher than the melting temperature at the nozzle of the machine, reaching a semi-liquid state. At this point, the polymer is extruded on the platform to create the first layer of the object and after that, the polymer continues to be printed on top of the previous layer, so that, filament fuses with the previous layer and then is solidified at room temperature after printing [3], [4]. 
 
