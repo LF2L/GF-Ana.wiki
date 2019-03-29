@@ -26,15 +26,15 @@ AM classification has been made in different works by the application, the initi
 
 _Table 1. Additive manufacturing classification. Adapted from [2]._
 
-| Category | Description | Technologies |
-|:--------:|:-----------:|:------------:|
-|Binder jetting|A liquid bonding agent is selectively deposited to fuse powder materials|3D Powder Binding Process (3DP)|
-|Material jetting|Droplets of build material (such as photopolymer or thermoplastic materials) are selectively deposited|Inkjet Printing, Aerosol Jet Printing (AJ-P)|
-|Direct energy deposition|Focused thermal energy (e.g., laser or plasma arc) is used to fuse materials by melting as they are being deposited| |
-|Material extrusion|Material is selectively dispensed through a nozzle|Fused Deposition Modelling (FDM), 3D Dispensing (3D Plotting, 3D Micro-extrusion and 3D Fiber Deposition)|
-|Powder bed fusion|Thermal energy provided by a laser or an electron beam selectively fuses regions of a powder bed|Selective Laser Sintering (SLS)|
-|Sheet lamination|Sheets of material are bonded together to form an object|Laminated Object Manufacturing (LOM)|
-|Vat photopolymerization|Liquid photopolymer in a vat is selectively cured by light-activated polymerization|Stereolithography (SLA), Digital Light Processing (DLP), Continuous Liquid Interface Production (CLIP), Multiphoton Polymerization (Two photons: TPA)|
+| Category | Description | Technologies | Typical materials |
+|:--------:|:-----------:|:------------:|:-----------------:|
+|Binder jetting|A liquid bonding agent is selectively deposited to fuse powder materials|3D Powder Binding Process (3DP)|Powdered plastic, metal, ceramics, glass and sand.|
+|Material jetting|Droplets of build material (such as photopolymer or thermoplastic materials) are selectively deposited|Inkjet Printing, Aerosol Jet Printing (AJ-P)|Photopolymers, polymers, waxes.|
+|Direct energy deposition|Focused thermal energy (e.g., laser or plasma arc) is used to fuse materials by melting as they are being deposited|Laser Metal Deposition (LMD)|Metal wire and powder, with ceramics.|
+|Material extrusion|Material is selectively dispensed through a nozzle|Fused Deposition Modelling (FDM), 3D Dispensing (3D Plotting, 3D Micro-extrusion and 3D Fiber Deposition)|Thermoplastic filaments and pellets, liquids and slurries (Syringe types).|
+|Powder bed fusion|Thermal energy provided by a laser or an electron beam selectively fuses regions of a powder bed|Selective Laser Sintering (SLS)|Plastics, metal and ceramic powders, sand.|
+|Sheet lamination|Sheets of material are bonded together to form an object|Laminated Object Manufacturing (LOM)|Paper, plastic sheets, metal foils/tapes.|
+|Vat photopolymerization|Liquid photopolymer in a vat is selectively cured by light-activated polymerization|Stereolithography (SLA), Digital Light Processing (DLP), Continuous Liquid Interface Production (CLIP), Multiphoton Polymerization (Two photons: TPA)|UV-Curable photopolymer resins.|
 
 Fused Deposition Modelling is the most common method of 3D Printing. This process usually uses thermoplastic polymer filaments that are heated until a temperature slightly higher than the melting temperature at the nozzle of the machine, reaching a semi-liquid state. At this point, the polymer is extruded on the platform to create the first layer of the object and after that, the polymer continues to be printed on top of the previous layer, so that, filament fuses with the previous layer and then is solidified at room temperature after printing [3], [4]. 
 
