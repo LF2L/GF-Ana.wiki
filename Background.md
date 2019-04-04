@@ -97,7 +97,7 @@ _Figure 5. Identification symbols for plastic products. Taken from [13]._
 
 On the other hand, automated sorting relies on methods which make use of intrinsic physical, chemical or optical properties of polymers to determine its type and the separation route that is more suitable and therefore, the costs of operation are higher [14]. Automated techniques are divided in two categories: direct and indirect sorting. Direct sorting refers to the usage of material properties like magnetic susceptibility, electrical conductivity, etc. In contrast, indirect sorting utilizes sensors in order to detect the plastic waste’s presence [15]. In table 2, the description of the automated sorting techniques is shown.
 
-_Table 2. Direct sorting methods optimal for waste materials. Direct sorting techniques: Indirect sorting techniques: [15]_
+_Table 2. Direct sorting methods optimal for waste materials. (DS) Direct sorting techniques and (IS) Indirect sorting techniques. [15]_
 
 | Technology | Additional substances | Equipment | Separation principle | Description |
 |:----------:|:---------------------:|:---------:|:--------------------:|:------------|
