@@ -63,33 +63,42 @@
 
 [3]	T. D. Ngo, A. Kashani, G. Imbalzano, K. T. Q. Nguyen, and D. Hui, “Additive manufacturing ( 3D printing ): A review of materials , methods , applications and challenges,” Compos. Part B, vol. 143, no. February, pp. 172–196, 2018.
 
-[4]	F. A. C. Sanchez, “Methodological proposition to evaluate polymer recycling in open-source additive manufacturing contexts Doctoral Dissertation,” 2016.
+[4]	ASTM, “F2792-12a - Standard Terminology for Additive Manufacturing Technologies,” Rapid Manuf. Assoc., pp. 10–12, 2013.
 
-[5]	M. Despeisse et al., “Unlocking value for a circular economy through 3D printing : A research agenda,” Technol. Forecast. Soc. Chang., vol. 115, pp. 75–84, 2017.
+[5]	Hybrid Manufacturing Technologies, “7 Families of Additive Manufacturing.” [Online]. Available: http://www.hybridmanutech.com/resources.html#.
 
-[6]	Plastics Europe, “Plastics – the Facts 2018,” 2018.
+[6]	S. Crump, “Apparatus and method for creating three-dimensional objects,” 1992.
 
-[7]	M. Okan, H. M. Aydin, and M. Barsbay, “Current approaches to waste polymer utilization and minimization : a review Meltem Okan , a Halil Murat Aydin b and Murat Barsbay c * STATE AND CONVENTIONAL METHODS OF,” no. May, 2018.
+[7]	F. A. C. Sanchez, “Methodological proposition to evaluate polymer recycling in open-source additive manufacturing contexts Doctoral Dissertation,” 2016.
 
-[8]	K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
+[8]	M. Despeisse et al., “Unlocking value for a circular economy through 3D printing : A research agenda,” Technol. Forecast. Soc. Chang., vol. 115, pp. 75–84, 2017.
 
-[9]	O. Horodytska, F. J. Valdés, and A. Fullana, “Plastic flexible films waste management – A state of art review,” Waste Manag., vol. 77, pp. 413–425, 2018.
+[9]	Plastics Europe, “Plastics – the Facts 2018,” 2018.
 
-[10]	European Comission, “Plastic waste in the environment,” 2011.
+[10]	M. Okan, H. M. Aydin, and M. Barsbay, “Current approaches to waste polymer utilization and minimization : a review Meltem Okan , a Halil Murat Aydin b and Murat Barsbay c * STATE AND CONVENTIONAL METHODS OF,” no. May, 2018.
 
-[11]	S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
+[11]	K. Ragaert, L. Delva, and K. Van Geem, “Mechanical and chemical recycling of solid plastic waste,” Waste Manag., vol. 69, pp. 24–58, 2017.
 
-[12]	N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
+[12]	O. Horodytska, F. J. Valdés, and A. Fullana, “Plastic flexible films waste management – A state of art review,” Waste Manag., vol. 77, pp. 413–425, 2018.
 
-[13]	Eurostat, “Eurostat Database.” [Online]. Available: https://ec.europa.eu/eurostat/web/waste/data/database.
+[13]	K. Makenji, “Mechanical methods for recycling waste composites,” Manag. Recycl. Reuse Waste Compos., pp. 217–252, 2009.
 
-[14]	European Comission, “A European strategy for plastics in a circular economy.”
+[14]	S. Brunner, P. Fomin, and C. Kargel, “Automated sorting of polymer flakes : Fluorescence labeling and development of a measurement system prototype,” Waste Manag., vol. 38, pp. 49–60, 2015.
 
-[15]	M. Hestin, T. Faninger, and L. Milios, “Increased EU Plastics Recycling Targets : Environmental , Economic and Social Impact Assessment Final Report Prepared for Plastic Recyclers Europe,” 2016.
+[15]	European Commission, “Plastic waste in the environment,” 2011.
 
-[16]	Deloitte. ADEME, “Analyse de la chaîne de valeur du recyclage des plastiques en France - Synthèse,” 2014.
+[16]	S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
 
-[17]	GrandNancy, “Rapport annuel 2017,” 2017.
+[17]	N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
 
-[18]	European Comission, “A circular economy for plastics,” 2019.
+[18]	Eurostat, “Eurostat Database.” [Online]. Available: https://ec.europa.eu/eurostat/web/waste/data/database.
 
+[19]	European Commission, “A European strategy for plastics in a circular economy.”
+
+[20]	M. Hestin, T. Faninger, and L. Milios, “Increased EU Plastics Recycling Targets : Environmental , Economic and Social Impact Assessment Final Report Prepared for Plastic Recyclers Europe,” 2016.
+
+[21]	Deloitte. ADEME, “Analyse de la chaîne de valeur du recyclage des plastiques en France - Synthèse,” 2014.
+
+[22]	GrandNancy, “Rapport annuel 2017,” 2017.
+
+[23]	European Commission, “A circular economy for plastics,” 2019.
