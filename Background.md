@@ -3,6 +3,7 @@
 | Additive Manufacturing |
 | Plastics and polymers |
 | Plastic recycling |
+| Mechanical recycling |
 
 ## Additive Manufacturing
 
@@ -84,3 +85,20 @@ Finally, the last category is the quaternary recycling, which is linked with ene
 
 In order to choose the more suitable method for this study, their feasibility in local circuit was analyzed. Firstly, tertiary recycling was discarded due to the elevated costs that implies the technology that is required. Secondly, quaternary recycling was also discarded because the valorization of wastes is not possible to achieve. Thirdly, primary recycling is feasible in a local circuit. However, FDM technology does not produce wastes, so that mechanical recycling is the most suitable method for this work.
 
+## Mechanical recycling
+
+Mechanical recycling of plastics is composed by the following steps:
+ 
+_Figure 4. Steps of mechanical recycling. Adapted from [13]._
+
+The initial sorting is realized to separate the plastic from other kind of wastes, such as paper, glass, wood, metals, etc. In contrast, second sorting step is performed to make a separation of plastics by type of polymer. On the one hand, the majority of plastic sorting is carried out by hand, which is a slow and very intensive labor [14]. In addition, it requires an effective training of the operators in order to improve the separation quality and to decrease the potential contamination and that is why it is more likely to be implemented where the manual labor is low-cost. However, manual separation is able to achieve a 95% of sorting efficiency and therefore, it is capable to reduce the effort required at a recycling plant [13]. In this technique, operators are based on the identification symbols and their expertise in plastic identification. The identification symbols currently employed in plastic products are shown in figure 5.
+ 
+_Figure 5. Identification symbols for plastic products. Taken from [13]._
+
+On the other hand, automated sorting relies on methods which make use of intrinsic physical, chemical or optical properties of polymers to determine its type and the separation route that is more suitable and therefore, the costs of operation are higher [14]. Automated techniques are divided in two categories: direct and indirect sorting. Direct sorting refers to the usage of material properties like magnetic susceptibility, electrical conductivity, etc. In contrast, indirect sorting utilizes sensors in order to detect the plastic waste’s presence [15]. In table 2, the description of the automated sorting techniques is shown.
+
+_Table 2. Direct sorting methods optimal for waste materials. Direct sorting techniques: , (2) Tribo-electrostatic, (3) Hydro-cyclone, (4) Jigging, (5) Froth flotation, (6) Air separator. Indirect sorting techniques: (7) Laser induced breakdown spectroscopy LIBS, (8) X-ray fluorescence XRF and (9) Spectroscopic sorting. [15]_
+
+| Technology | Additional substances | Equipment | Separation principle | Description |
+|:----------:|:----------------------|:---------:|:--------------------:|:-----------:|
+| Magnetic density separation (MDS) | Magnetic liquid (ferrofluid) | Large magnets | Difference in density | Wastes are mixed with the magnetic liquid and introduced between magnets who create a magnetic field, making that polymeric materials float at different levels. They are collected by separator blades. |
