@@ -17,7 +17,7 @@ AM processing is composed by three principal steps which are illustrated in figu
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/AM%20steps.PNG]]
 
-Figure 1. General steps in Additive Manufacturing processing. Taken from [2].
+_Figure 1. General steps in Additive Manufacturing processing. Taken from [2]._
 
 The main issues that need to be dealt to establish AM processing as a manufacturing tool on a large scale are build speed, mechanical properties, resolution and multi-material construction. First, AM technologies are still low in comparison to mass production injection, even if AM contemplates a faster product development by reducing the time in product design and in production of complex parts. Second, due to the layer-by-layer production, the intersection area of printed layers represents weak regions that facilitate the disintegration part and decrease the mechanical properties in that section. Third, post-processing is required to remove the stair-step appearance from the surface, which is important since insufficient resolution may have a significant influence on the quality and functionality of the object. Finally, producing a part by the mixing of different materials is a difficult task because of the differences in reactivities, thermal and rheological behavior and possibly the incompatibilities between materials that may arrived.
 
@@ -89,10 +89,14 @@ In order to choose the more suitable method for this study, their feasibility in
 
 Mechanical recycling of plastics is composed by the following steps:
  
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/AM%20families.png]]
+
 _Figure 4. Steps of mechanical recycling. Adapted from [13]._
 
 The initial sorting is realized to separate the plastic from other kind of wastes, such as paper, glass, wood, metals, etc. In contrast, second sorting step is performed to make a separation of plastics by type of polymer. On the one hand, the majority of plastic sorting is carried out by hand, which is a slow and very intensive labor [14]. In addition, it requires an effective training of the operators in order to improve the separation quality and to decrease the potential contamination and that is why it is more likely to be implemented where the manual labor is low-cost. However, manual separation is able to achieve a 95% of sorting efficiency and therefore, it is capable to reduce the effort required at a recycling plant [13]. In this technique, operators are based on the identification symbols and their expertise in plastic identification. The identification symbols currently employed in plastic products are shown in figure 5.
  
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Identification%20symbols.png]]
+
 _Figure 5. Identification symbols for plastic products. Taken from [13]._
 
 On the other hand, automated sorting relies on methods which make use of intrinsic physical, chemical or optical properties of polymers to determine its type and the separation route that is more suitable and therefore, the costs of operation are higher [14]. Automated techniques are divided in two categories: direct and indirect sorting. Direct sorting refers to the usage of material properties like magnetic susceptibility, electrical conductivity, etc. In contrast, indirect sorting utilizes sensors in order to detect the plastic waste’s presence [15]. In table 2, the description of the automated sorting techniques is shown.
