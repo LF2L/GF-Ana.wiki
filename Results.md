@@ -20,6 +20,8 @@ In table 3, the different plastic resins that compose the main household packagi
 
 _Table 3. Polymers in main household packaging applications [19]._
 
+[[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Uses%20of%20plastic%20resins%20in%20household%20packaging.PNG]]
+
 In 2016, 21,7 million tons of post-consumer plastic waste were collected in Europe, from which 31,1% was recycled, 41,6% was sent to energy recovery and 27,3% was landfilled. The countries with landfill restriction implemented were Finland, Norway, Belgium, Luxemburg, Denmark, Sweden, Netherlands, Germany, Austria and Switzerland, which constitutes almost the third part of the countries that belongs to the European Union. In order to prevent leakage of plastics into the environment and to improve the resources efficiency and circularity, diverse initiatives have been emerging, such as Plastics 2030. The Voluntary Commitment created by them, proposed the increase of engagement, the promotion of innovation along the life cycle products and reaching in 2030 a 60% of plastic packaging waste reused and recycled in order to achieve this targets [9]. In figure 11, the quantity of recycled plastics used in different economical sectors in Europe are shown.
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Principal%20uses%20of%20recycled%20plastics%20in%20Europe.png]]
