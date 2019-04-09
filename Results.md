@@ -16,9 +16,9 @@ _Figure 7. Plastic waste generation in Europe 2015. [17]_
 
 _Figure 8. Plastic resins content in waste streams in Europe - 2012. [18]_
 
-In table 3, the different plastic resins that compose the main household packaging products are classified by type of product. PET is the most employed resin in plastic packaging products as it is exposed in figure 9 and table 3. Therefore, it is the most probable resin to be found in packaging plastic wastes.
+In table 4, the different plastic resins that compose the main household packaging products are classified by type of product. PET is the most employed resin in plastic packaging products as it is exposed in figure 9 and table 3. Therefore, it is the most probable resin to be found in packaging plastic wastes.
 
-_Table 3. Polymers in main household packaging applications [19]._
+_Table 4. Polymers in main household packaging applications [19]._
 
 [[https://github.com/LF2L/GF-Ana/blob/master/Figures/Statistics/Uses%20of%20plastic%20resins%20in%20household%20packaging.PNG]]
 
