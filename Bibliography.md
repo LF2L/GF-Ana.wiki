@@ -85,20 +85,21 @@
 
 [14]	S. Brunner, P. Fomin, and C. Kargel, “Automated sorting of polymer flakes : Fluorescence labeling and development of a measurement system prototype,” Waste Manag., vol. 38, pp. 49–60, 2015.
 
-[15]	European Commission, “Plastic waste in the environment,” 2011.
+[15]	S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
 
-[16]	S. Paulraj, S. Hait, and A. Thakur, “A review on automated sorting of source-separated municipal solid waste for recycling,” Waste Manag., vol. 60, pp. 56–74, 2017.
+[16]	Eurostat, “Eurostat Database.” [Online]. Available: https://ec.europa.eu/eurostat/web/waste/data/database.
 
-[17]	N. E. Zander, M. Gillan, and R. H. Lambeth, “Recycled polyethylene terephthalate as a new FFF feedstock material,” Addit. Manuf., vol. 21, no. January, pp. 174–182, 2018.
+[17]	European Commission, “A European strategy for plastics in a circular economy.”
 
-[18]	Eurostat, “Eurostat Database.” [Online]. Available: https://ec.europa.eu/eurostat/web/waste/data/database.
+[18]	M. Hestin, T. Faninger, and L. Milios, “Increased EU Plastics Recycling Targets : Environmental , Economic and Social Impact Assessment Final Report Prepared for Plastic Recyclers Europe,” 2016.
 
-[19]	European Commission, “A European strategy for plastics in a circular economy.”
+[19]	European Commission, “Plastic waste in the environment,” 2011.
 
-[20]	M. Hestin, T. Faninger, and L. Milios, “Increased EU Plastics Recycling Targets : Environmental , Economic and Social Impact Assessment Final Report Prepared for Plastic Recyclers Europe,” 2016.
+[20]	European Commission, “A circular economy for plastics,” 2019.
 
 [21]	Deloitte. ADEME, “Analyse de la chaîne de valeur du recyclage des plastiques en France - Synthèse,” 2014.
 
-[22]	GrandNancy, “Rapport annuel 2017,” 2017.
+[22]	Le Figaro, “50 industriels s’engagent sur le recyclage de plastique,” 2018.
 
-[23]	European Commission, “A circular economy for plastics,” 2019.
+[23]	GrandNancy, “Rapport annuel 2017,” 2017.
+
